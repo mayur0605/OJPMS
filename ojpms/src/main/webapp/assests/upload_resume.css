@@ -1,0 +1,103 @@
+/* =========================================
+   UPLOAD RESUME PAGE
+========================================= */
+.upload-wrapper {
+	min-height: 80vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 40px 20px;
+}
+
+/* =========================================
+   CARD
+========================================= */
+.upload-card {
+	width: 100%;
+	max-width: 650px;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: 28px;
+	padding: 40px;
+	text-align: center;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+}
+
+/* =========================================
+   ICON
+========================================= */
+.upload-icon {
+	font-size: 70px;
+	margin-bottom: 15px;
+}
+
+/* =========================================
+   TITLE
+========================================= */
+.upload-card h1 {
+	margin-bottom: 10px;
+}
+
+.upload-card p {
+	margin-bottom: 30px;
+}
+
+/* =========================================
+   FILE INPUT
+========================================= */
+.file-box {
+	border: 2px dashed var(--primary);
+	border-radius: 20px;
+	padding: 35px;
+	margin-bottom: 25px;
+	background: rgba(99, 102, 241, .05);
+}
+
+.file-box input[type="file"] {
+	cursor: pointer;
+}
+
+/* =========================================
+   BUTTON
+========================================= */
+.upload-btn {
+	width: 100%;
+	padding: 15px;
+	border: none;
+	border-radius: 16px;
+	background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+	color: white;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: .3s;
+}
+
+.upload-btn:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 10px 25px rgba(99, 102, 241, .25);
+}
+
+/* =========================================
+   INFO BOX
+========================================= */
+.resume-info {
+	margin-top: 25px;
+	padding: 15px;
+	border-radius: 16px;
+	background: rgba(34, 197, 94, .08);
+	color: var(--text);
+	font-size: 14px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media ( max-width :700px) {
+	.upload-card {
+		padding: 25px;
+	}
+	.upload-icon {
+		font-size: 55px;
+	}
+}
